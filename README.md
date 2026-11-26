@@ -6,12 +6,13 @@ Please link **only** to event **subdirectories**, not to individual files, to av
 
 Event folders are generated from `_meta/events.csv` and `_meta/talks.csv`.
 
-**102** events, **118** talks, **24** series, **19** cities, **23** years (2002--2026).
+**103** events, **119** talks, **24** series, **19** cities, **23** years (2002--2026).
 
 ## By year
 
 ### 2026
 
+- **2026-11-25** [WPC 2026](2025-2029/2026/wpc-2026/)
 - **2026-11-07** [Data & AI Builders Conference 2026](2025-2029/2026/data-ai-builders-conference-2026/)
 - **2026-09-18** [SQL Start 2026](2025-2029/2026/sql-start-2026/)
 - **2026-06-24** [AperiTeams Conference 2026](2025-2029/2026/aperiteams-conference-2026/)
@@ -339,6 +340,7 @@ Event folders are generated from `_meta/events.csv` and `_meta/talks.csv`.
 
 ### WPC
 
+- **2026-11-25** [WPC 2026](2025-2029/2026/wpc-2026/)
 - **2025-12-02** [WPC 2025](2025-2029/2025/wpc-2025/)
 - **2024-11-28** [WPC 2024](2020-2024/2024/wpc-2024/)
 - **2023-11-29** [WPC 2023](2020-2024/2023/wpc-2023/)

@@ -14,6 +14,8 @@
   - Talk: Azure SQL Database - Essentials
 - [SQL Start 2026](2026/sql-start-2026/)
   - Talk: Azure SQL Database per dev: tutte le novità da non perdere
+- [WPC 2026](2026/wpc-2026/)
+  - Talk: SQL Server e Azure SQL: architetture dati tra on-premises, cloud e AI
 - [XE One Day 2026](2026/xe-one-day-2026/)
   - Talk: Polyglot data, meno complessità
 
